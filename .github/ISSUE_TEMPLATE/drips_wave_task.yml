@@ -1,0 +1,53 @@
+name: "Drips Wave Task"
+description: "Standard template for Drips Wave contributor issues"
+title: "[Wave] "
+labels: ["drips-wave"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Drips Wave Contribution
+        Fill in all sections. Incomplete issues will not be assigned.
+
+  - type: textarea
+    id: background
+    attributes:
+      label: "Background / Context"
+      description: "What is this task about? Why does it matter?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Acceptance Criteria"
+      description: "Bullet list of exactly what must be built and tested."
+    validations:
+      required: true
+
+  - type: textarea
+    id: review
+    attributes:
+      label: "Review Expectations"
+      description: "Constraints on scope, cycle length, PR format."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: "Complexity & Points"
+      options:
+        - "Trivial — 100 pts"
+        - "Medium — 150 pts"
+        - "High — 200 pts"
+    validations:
+      required: true
+
+  - type: input
+    id: tags
+    attributes:
+      label: "Activity Tags"
+      placeholder: "rust-contract, enhancement, documentation"
+    validations:
+      required: true
