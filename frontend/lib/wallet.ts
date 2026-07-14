@@ -4,7 +4,7 @@ import {
   FREIGHTER_ID,
   XBULL_ID,
   allowAllModules,
-} from "@creit-tech/stellar-wallets-kit";
+} from "@creit.tech/stellar-wallets-kit";
 
 const NETWORK = (process.env.NEXT_PUBLIC_NETWORK ?? "testnet") as "testnet" | "mainnet";
 
