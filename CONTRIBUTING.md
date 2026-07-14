@@ -73,8 +73,8 @@ rustup target add wasm32-unknown-unknown
 cargo install --locked soroban-cli
 
 # 3. Clone and build
-git clone https://github.com/YOUR_ORG/vela-protocol
-cd vela-protocol
+git clone https://github.com/Macnelson9/Stellar-Protocol
+cd Stellar-Protocol
 cargo build --workspace
 cargo test --workspace
 ```
